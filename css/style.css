@@ -1,0 +1,123 @@
+
+body {
+    padding: 40px;
+    font-family:Arial, 'Courier New', Courier, monospace, sans-serif;
+    background-color: #f7ccf4;
+}
+
+h1 {
+    font-size: 48px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: #222222;
+}
+
+h2 {
+    font-size: 32px;
+    color: #444444;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555555;
+}
+
+@media screen and (max-width: 1024px) 
+ {
+    body {
+        padding: 32px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 17px;
+        line-height: 1.5;
+    }
+}
+
+
+@media screen and (max-width: 768px) 
+ {
+    body {
+        padding: 28px;
+    }
+
+    h1 {
+        font-family: "Helvetica Neue", sans-serif;
+        color: #9b36e8;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.45;
+    }
+}
+
+@media screen and (max-width: 600px) 
+ {
+    body {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        color: #6a1b9a;
+    }
+
+    p {
+        font-size: 15px;
+        color: #000000;
+    }
+}
+
+@media screen and (max-width: 480px) 
+{
+    body {
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+        color: #331744;
+
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+}
+
+@media screen and (max-width: 320px) 
+{
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 20px;
+        color: #b71c1c;
+    }
+
+    p {
+        font-size: 13px;
+        line-height: 1.3;
+    }
+}
+
+
+
